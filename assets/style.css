@@ -89,3 +89,13 @@ body{font-family:var(--font-body);font-size:16px;line-height:1.63;letter-spacing
 .tpc-home-link a{white-space:nowrap}
 @media(max-width:1000px){.tpc-member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.tpc-member-grid{grid-template-columns:1fr;gap:10px}.tpc-member{padding:14px 16px}.tpc-home-link{align-items:stretch;flex-direction:column;gap:14px}.tpc-home-link a{text-align:center;width:100%}}
+
+.committee-card.full-span{grid-column:1 / -1}
+.tpc-wide{padding-bottom:18px}
+.tpc-inline-note{margin:0 0 18px;color:#627a89;font-size:14px;line-height:1.65}
+.tpc-inline-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.tpc-inline-grid li{background:#f8fbfd;border:1px solid #deebf2;border-radius:10px;padding:14px 16px;border-bottom:1px solid #deebf2}
+.tpc-inline-grid strong{display:block;color:#183e58;font-size:15px;line-height:1.42;font-weight:750}
+.tpc-inline-grid span{display:block;color:#597285;font-size:13px;line-height:1.48;margin-top:4px}
+@media(max-width:1000px){.tpc-inline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.tpc-inline-grid{grid-template-columns:1fr}}
