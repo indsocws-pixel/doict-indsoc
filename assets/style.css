@@ -72,30 +72,41 @@ body{font-family:var(--font-body);font-size:16px;line-height:1.63;letter-spacing
 .committee-card .committee-email:focus-visible{outline:2px solid #0789bd;outline-offset:2px;border-radius:3px}
 @media(max-width:640px){.committee-card .committee-email{font-size:13px}}
 
-
-/* V9: Technical Program Committee member roster */
-#tpc-members{scroll-margin-top:105px}
-.tpc-jump{margin:16px 0 0!important}
-.tpc-jump a{display:inline-flex;align-items:center;gap:6px;color:#a8e9fc;font-size:14px;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
-.tpc-jump a:hover{color:#fff}
-.tpc-member-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:27px 0 0;padding:0;list-style:none}
-.tpc-member{background:#fff;border:1px solid #dce9f0;border-radius:10px;padding:17px 19px;min-width:0;box-shadow:0 7px 19px rgba(8,48,75,.035)}
-.tpc-member strong{display:block;color:#183e58;font-family:var(--font-heading);font-size:15px;line-height:1.42;font-weight:750;overflow-wrap:anywhere}
-.tpc-member span{display:block;color:#597285;font-size:14px;line-height:1.5;margin-top:5px;overflow-wrap:anywhere}
-.tpc-home-link{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:25px 0 15px;padding:19px 23px;background:linear-gradient(105deg,#edf8fb,#fff);border:1px solid #d2e8f0;border-radius:12px}
-.tpc-home-link strong,.tpc-home-link small{display:block}
-.tpc-home-link strong{color:#17445e;font:800 16px var(--font-heading)}
-.tpc-home-link small{color:#607988;font-size:13px;margin-top:4px}
-.tpc-home-link a{white-space:nowrap}
-@media(max-width:1000px){.tpc-member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.tpc-member-grid{grid-template-columns:1fr;gap:10px}.tpc-member{padding:14px 16px}.tpc-home-link{align-items:stretch;flex-direction:column;gap:14px}.tpc-home-link a{text-align:center;width:100%}}
-
-.committee-card.full-span{grid-column:1 / -1}
-.tpc-wide{padding-bottom:18px}
-.tpc-inline-note{margin:0 0 18px;color:#627a89;font-size:14px;line-height:1.65}
-.tpc-inline-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
-.tpc-inline-grid li{background:#f8fbfd;border:1px solid #deebf2;border-radius:10px;padding:14px 16px;border-bottom:1px solid #deebf2}
-.tpc-inline-grid strong{display:block;color:#183e58;font-size:15px;line-height:1.42;font-weight:750}
-.tpc-inline-grid span{display:block;color:#597285;font-size:13px;line-height:1.48;margin-top:4px}
-@media(max-width:1000px){.tpc-inline-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.tpc-inline-grid{grid-template-columns:1fr}}
+/* The roster sits between the two groups of chair cards. */
+#tpc-members {
+  margin-top: 23px;
+  scroll-margin-top: 105px;
+}
+.committee-grid.chair-pair { margin-top: 23px; }
+.tpc-heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 14px;
+  color: #526a7a;
+  font-size: 14px;
+}
+.tpc-heading-row h3 { margin: 0; }
+.tpc-heading-row a { color: #09668d; font-weight: 700; }
+.tpc-roster {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 24px;
+}
+#tpc-members li {
+  min-width: 0;
+  padding: 9px 0;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  border: 0;
+  border-top: 1px solid #e0eaf1;
+}
+.tpc-roster span { display: block; }
+@media (max-width: 1000px) {
+  .tpc-roster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .tpc-roster { grid-template-columns: minmax(0, 1fr); }
+}
