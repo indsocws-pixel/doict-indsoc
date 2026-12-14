@@ -39,10 +39,6 @@ The emails are displayed below each affiliation and open the visitor's default e
 - Submission portal URL: https://reviewsdue.com/conferences/infocom-workshops-2027/submissions/new?track=doict-indsoc
 - Note: The exact paper submission cutoff time/time zone is not specified in the supplied CFP. Check the ReviewsDue system or organizers for the authoritative cutoff.
 
+## Technical Program Committee
 
-## V9 updates (December 2026)
-- Added 26 Technical Program Committee members from the organizers' `TPC member.docx` to `committee.html#tpc-members`, following the original document order.
-- Each member shows only **name, institution/company, country**. No member email addresses are published.
-- Added a link to the full roster from the homepage Organization section and an anchor shortcut on the Organization page.
-- All V8 pages, dates, submission link, official CFP poster and other resources remain unchanged.
-- To update the roster later, modify `committee.html` in the `tpc-member-grid` list.
+The homepage and Organization page show 27 members in a full-width section above Publicity Co-Chairs and Web Chair. To update the list, edit the `tpc-roster` list and the count in `tpc-heading-row` in both `index.html` and `committee.html`. Each entry contains a name, affiliation and country.
