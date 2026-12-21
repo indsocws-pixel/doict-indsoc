@@ -41,4 +41,4 @@ The emails are displayed below each affiliation and open the visitor's default e
 
 ## Technical Program Committee
 
-The homepage and Organization page show 27 members in a full-width section above Publicity Co-Chairs and Web Chair. To update the list, edit the `tpc-roster` list and the count in `tpc-heading-row` in both `index.html` and `committee.html`. Each entry contains a name, affiliation and country.
+The homepage and Organization page show 35 members, with the eight industry members listed first, in a full-width section above Publicity Co-Chairs and Web Chair. To update the list, edit the `tpc-roster` list and the count in `tpc-heading-row` in both `index.html` and `committee.html`. Each entry contains a name, affiliation and country.
