@@ -1,4 +1,4 @@
-# DOICT-IndSoc 2027 — Website V9 (TPC Members)
+# DOICT-IndSoc 2027 — Website V15
 
 Static GitHub Pages website for IEEE INFOCOM 2027 DOICT-IndSoc Workshop.
 
@@ -8,7 +8,7 @@ Static GitHub Pages website for IEEE INFOCOM 2027 DOICT-IndSoc Workshop.
 - The official CFP PDF provided by the organizers is included as `assets/DOICT-IndSoc-2027-Official-CFP.pdf` and has preview + download links on the homepage and CFP page.
 - The poster card shows a genuine thumbnail rendered from that PDF. The previous coming-soon placeholder and dynamic file checking have been removed.
 - Site typography is updated to **Manrope (headings)** and **Source Sans 3 (body text)** loaded via Google Fonts, with system fallbacks when external fonts are unavailable. No font files are bundled.
-- All 2027 text, committee members, dates, 2026 history and countdown behavior are kept from V5.
+- The final submission date is January 12, 2027. The homepage countdown runs to the start of that date in UTC. Check ReviewsDue for the exact cutoff.
 
 ## Update later
 
@@ -41,4 +41,4 @@ The emails are displayed below each affiliation and open the visitor's default e
 
 ## Technical Program Committee
 
-The homepage and Organization page show 35 members, with the eight industry members listed first, in a full-width section above Publicity Co-Chairs and Web Chair. To update the list, edit the `tpc-roster` list and the count in `tpc-heading-row` in both `index.html` and `committee.html`. Each entry contains a name, affiliation and country.
+The homepage and Organization page show 40 members, with the seven industry members listed first, in a full-width section above Publicity Co-Chairs and Web Chair. To update the list, edit the `tpc-roster` list and the count in `tpc-heading-row` in both `index.html` and `committee.html`. Each entry contains a name, affiliation and country.
