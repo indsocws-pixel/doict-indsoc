@@ -110,3 +110,22 @@ body{font-family:var(--font-body);font-size:16px;line-height:1.63;letter-spacing
 @media (max-width: 540px) {
   .tpc-roster { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Keep each date together and wrap the pair on narrow screens. */
+.date-list .revised-date {
+  white-space: normal;
+  text-align: right;
+}
+.revised-date del, .revised-date time {
+  display: inline-block;
+  white-space: nowrap;
+}
+.revised-date del {
+  color: #586f7e;
+  font-weight: 500;
+  margin-right: 0.35em;
+}
+.fact .revised-date del { display: block; margin-right: 0; }
+@media (max-width: 760px) {
+  .date-list .revised-date { text-align: left; }
+}
